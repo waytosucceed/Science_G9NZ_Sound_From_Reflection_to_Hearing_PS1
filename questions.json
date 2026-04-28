@@ -1,0 +1,90 @@
+{
+  "heading": "G9NZ_Sound: From Reflection to Hearing",
+  "topics": [
+    {
+      "heading": "Sound: From Reflection to Hearing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["State the role of the cochlea in hearing. (2 marks)"],
+          "text_area": "",
+          "answer": ["The cochlea plays an important role in hearing by converting sound vibrations into electrical signals. It is a fluid-filled structure in the inner ear that contains tiny hair-like cells called cilia. When vibrations from the middle ear enter the cochlea, they cause the fluid inside it to move, which in turn bends the cilia. This movement converts the vibrations into electrical impulses that are carried to the brain through the auditory nerve, where they are interpreted as sound. "]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["What is the function of the eardrum?  (2 marks)"],
+          "text_area": "",
+          "answer": ["The eardrum is a thin, stretched membrane that plays an important role in hearing. When sound waves enter the ear through the auditory canal, they strike the eardrum and cause it to vibrate. These vibrations match the frequency of the incoming sound waves. The eardrum then transfers these vibrations to the three small bones of the middle ear, which further amplify the sound. In this way, the eardrum acts as a link between sound waves in the air and mechanical vibrations inside the ear, helping in the process of hearing. "]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["In the diagram given below, a sound wave reflects from a surface and reaches the ear. For the sound to be heard at maximum intensity, find the value of angle X (3 marks)<br><img width='35%' src='./assests/images/1.png'>"],
+          "text_area": "",
+          "answer": ["Graph B is a male voice because it has fewer waves than graph A. This means it has a lower frequency. Since pitch depends on frequency, a lower frequency produces a deeper (low-pitched) sound. Male voices are generally deeper, so graph B represents a male voice."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["A person claps their hands near a cliff and hears the echo after 2 seconds. Calculate the distance between the person and the cliff, given that the speed of sound in air is 340 m/s.  (3 marks)<br>Given:<br>Time = ______sec<br>Speed of sound = ______m/s<br><br>Formula: <br>Speed = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>So, distance = ______ x ______<br><br>Calculation:<br>Total distance travelled by sound = ______ x ______ = ______m<br>Since this distance includes both going and returning, the actual distance to the reflecting surface is: <br>Distance = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>Final answer: ______m"],
+          "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["2","340","distance","time","speed","time","340","2","680","680","2","340"]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["How do humans produce sound? Explain the process with the help of a labelled diagram. (3 marks) <br><b><i>Note: Draw a neat and labelled diagram of the human voice box in your notebook to support your answer</i></b>"],
+          "text_area": "",
+          "answer": ["In humans, sound is produced by a structure called the “Voice box (larynx)”, located in our throat. <br>Inside the larynx, there are two thin muscles called vocal cords. When we speak, air from our lungs passes through these vocal cords, causing them to vibrate. <br>These vibrations produce sound waves. The tightness and length of the vocal cords change, which affects the pitch of the sound we produce. <br>Tighter vocal cords → faster vibrations → higher pitch<br>Looser vocal cords → slower vibrations → lower pitch"]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+           "question": ["A submarine in the ocean near New Zealand sends out a sonar pulse and receives the echo after 1.02 seconds. If the speed of sound in seawater is 1530 m/s, calculate how far the underwater cliff is from the submarine. (3 marks)<br>Given:<br>Time = ______sec<br>Speed of sound = ______m/s<br><br>Formula: <br>Speed = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>So, distance = ______ x ______<br><br>Calculation:<br>Total distance travelled by sound = ______ x ______ = ______m<br>Since the sound travels to the cliff and back, the one-way distance is half of the total distance. <br>Distance = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>Final answer: ______m"],
+          "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["1.02","1530","distance","time","speed","time","1530","1.02","1560.6","1560.6","2","780.3"]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["Explain the applications of reflection of sound in everyday life.  (3 marks)"],
+           "text_area": "",
+          "answer": ["1. Megaphones (loudhailers), horns, and musical instruments like trumpet and shehnai: These devices are designed in such a way that sound does not spread in all directions. Instead, it is directed and focused in one direction. Inside these instruments, sound waves undergo multiple reflections, which help guide the sound forward. This makes the sound louder and clearer for the listener. <br>2. Stethoscope: A stethoscope uses the reflection of sound to help doctors hear faint sounds like heartbeats and breathing more clearly. The sound travels through the tube and gets guided to the ears with minimum loss, making it easier to listen carefully. <br>3. Concert halls, cinema halls, and conference halls: These places are specially designed to control reflection of sound. A suitable amount of reflection helps sound reach all parts of the hall clearly. At the same time, materials like curtains, seats, and panels are used to reduce excess reverberation, so the sound does not become unclear.  "]
+        },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": ["What is an electronic balance? Describe the steps you would follow to use an electronic balance safely and accurately in a laboratory. (3 marks)"],
+          "text_area": "",
+          "answer": ["An electronic balance is a laboratory instrument used to measure the mass of substances accurately. It is commonly used in science labs to weigh chemicals and other materials. <br>Instructions for Using an Electronic Balance:<br> 1. 9Place the balance on a stable surface, switch it on, and let it stabilize.<br>2. Press the tare (zero) button before weighing.<br>3. Use a container or weighing paper, then tare again if needed.<br>4. Add the substance carefully and wait for a stable reading.<br>5. Record the mass, remove the sample, and clean the balance after use."]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": ["Describe the journey of sound through the human ear from outer ear to brain. (5 marks)"],
+           "text_area": "",
+          "answer": ["When sound waves travel through the air and reach your ears, the process of hearing begins. <br>First, the outer ear (pinna) collects and gathers the sound waves and directs them into the auditory canal. <br>The sound waves then travel through the canal until they reach the eardrum, which is a very thin, stretched membrane (about the size of your little fingernail). When the sound waves hit it, the eardrum vibrates. <br>These vibrations are then passed to three of the smallest bones in the human body: Hammer (malleus) , Anvil (incus) , Stirrup (Stapes)<br>These bones amplify (increase) the vibrations and the stirrup, which is the smallest bone, transfers these vibrations into a coiled, fluid-filled structure called the cochlea. <br>Inside the cochlea are thousands of tiny hair- like nerve endings called cilia. When the fluid inside the cochlea moves, these cilia bend and convert the vibrations into electrical signals. <br>These signals travel to the brain through the auditory nerve, and the brain interprets them as sound. "]
+        },
+        {
+          "questionNo": 10,
+          "section": "long",
+          "marks": 5,
+          "question": ["What is hearing loss? Explain how hearing loss occurs and describe the main causes that can affect a person’s ability to hear. (5 marks)"],
+          "text_area": "",
+          "answer": ["Hearing loss is a condition in which a person is unable to hear sounds clearly, either partially or completely. It can affect one or both ears and may be temporary or permanent.<br>Hearing loss occurs when any part of the hearing process does not work properly. Normally, sound waves travel through the ear canal to the eardrum, causing it to vibrate. These vibrations pass through tiny bones in the middle ear and reach the inner ear, where they are converted into electrical signals and sent to the brain. If there is a problem at any stage, hearing becomes weak or lost.<br>The main causes of hearing loss include:<br>1. Blockage in the ear canal due to earwax or foreign objects, which prevents sound from reaching the eardrum.<br>2. Fluid or infection in the middle ear, which interferes with sound vibrations.<br>3. The eardrum has been ruptured by an extremely loud noise or as the result of infection. <br>4. Listening to very loud sounds, especially above 120 dB, can damage the tiny hair cells (cilia) in the inner ear. Once damaged, these cells don’t repair themselves, which can result in permanent hearing loss. "]
+        }
+      ]
+    }
+  ]
+}
